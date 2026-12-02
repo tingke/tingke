@@ -25,6 +25,12 @@
 
 Vue 2 / 3 · TypeScript · Vite · ProseMirror · Tauri · React · Rust · WXT（浏览器扩展）· GitHub Actions
 
+## 来时路
+
+- 2017–2020：iOS（ObjC）。仓库列表里那些 iOS fork 是那几年的书签；LK* 组件是这个时期自己写的，已归档
+- 之后转到 Web（Vue），大部分时间在写业务代码
+- 2026：开始把踩过的坑做成工具——就是上面那些
+
 ## 联系
 
 📍 Wuhan, China · 欢迎交流组件库设计、编辑器架构、Obsidian 插件开发——直接开 Issue。
